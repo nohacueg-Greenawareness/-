@@ -9,3 +9,11 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
+{
+  "name": "Green Tarboosh Portal",
+  "description": "بوابة وعي تربوس الأخضر والوسائط التعليمية - البوابة الشاملة لتصميمات وشعارات ومستندات الكلية والجامعة والهمسات التربوية",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
